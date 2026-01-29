@@ -1,0 +1,556 @@
+2026-01-09-금요일
+#영임쌤 깃허브 접속 
+https://github.com/posasi2000/dongaAI
+★-------------------------------------------------------------------
+
+작업폴더
+dongaAI 작업폴더
+ ㄴday0106
+ ㄴday0108
+ ㄴday0109  VScode열기 메뉴 File => Open Folder
+    ㄴtest.py문서 생성 
+          실행할때 C:\~~~> python test.py
+          실행할때 C:\~~~> python test.py
+          실행할때 C:\~~~> test.py 실행안됩니다.
+    ㄴ01cal.py문서 
+    ㄴ02input.py문서 
+
+    제어문관련 pdf문서  23페이지까지 확인 
+
+
+
+2026-01-09-금요일
+다양하게 출력
+연산 - 비교연산, 논리연산
+if제어문 연습
+
+mindlogic에서 프롬프트 
+
+파이썬 언어 kor,eng,hap,avg,message변수사용 kor변수, eng변수
+데이터는 input()처리 총점,평균 처리후 if제어문으로 avg점수 70점부터 합격 처리 하도록 구현하세요. 
+마지막 데이터 출력
+
+
+
+파이썬언어로 AI응용활용개발설계작업을 위해서 ===>>> 프로그램설치
+파이썬언어로 AI응용활용개발설계작업을 위해서 ===>>> VScode파이썬언어코딩작업 연결
+
+순서1] 우리의 작업폴더 day0109폴더 생성
+순서2] 오늘 1월9일 금요일 수업내용
+ㄴprint()출력, 
+ㄴ키보드에서 데이터입력 변수=input('안내문') 단점은 무조건 문자열로 인식
+ㄴ숫자타입 정수형 27, 실수형 3.1415/ input()받은 데이터는 형변환필요
+ㄴ제어조건 if~else  if단독으로 사용가능, if~elif~else 
+ㄴ변수 왜? 사용할까?
+  첫번째사람 이름 name=input("안내문")  
+  첫번째사람 핸폰 phone=input("안내문")
+
+
+
+
+
+
+
+파이썬 형변환  int(), str(), float()
+파이썬 제어 if~  if~else  if~elif~else
+
+파이썬 변수는 데이터 기억하는 공간 variable 
+파이썬 출력 print()
+파이썬 입력 input()
+
+
+★-------------------------------------------------------------------
+# 파이썬 언어 문법의 주의사항
+1) 화면 print(), 키보드입력 input()  
+2) 파이썬은 들여쓰기 잘해야 합니다 
+3) 파이썬 파일 확장자  test.py 
+4) 파이썬 주석처리 # 한줄주석
+5) 파이썬 문자,문자열   'F'  "coffee"  "F"  'coffee'
+      
+
+윈도우 상태줄 검색입력란 cmd입력
+C:\Users\Donga> python --version
+  Python 3.12.10
+
+C:\Users\Donga>python 
+>>> print('홍길동')
+>>> print('kimyoung')
+>>> print("홍길동")
+>>> print("kimyoung")
+
+>>> print(홍길동)  #에러발생
+>>> print(honggil) #에러발생
+
+# 문자열데이터 ' '  " "  
+# 숫자데이터  78정수  34.56실수
+
+>>> print(2+3)     #숫자데이터
+>>> print("2"+"3") #문자데이터
+
+# True/False
+>>> print(True)
+>>> print(False)
+>>> print(true)   #에러발생
+>>> print(false)  #에러발생
+
+
+실습1] 여러분 안내문 이름,나이 출력  
+>>> print('이름: 홍길동')
+>>> print('나이: 27')
+
+변수에 설명  변하는 데이터값을 기억합니다. (20명 학생 점수데이터 필요합니다)
+title = 'snow'  정답정답
+'snow' =  title 에러에러입니다
+title변수가 'snow'문자데이터값을 할당=대입
+
+title = 'snow'  정답정답
+print(title) 
+title = 'summer'  
+print(title)
+
+실습2] 여러분 안내문 이름,나이  변수에 할당해서 출력, 변수이름 첫글자는 소문자 권장
+>>> name = '홍길동'
+>>> age = 27
+>>> print(name)
+>>> print(age)
+>>> print('이름:' ,name)
+>>> print('나이:', age)
+
+
+변수에 대한 내용을 조금만 실습
+>>> print("kor=90")
+>>> print("eng=85")
+>>> print("총점=175")
+
+실습3] 국어,영어,총점 각각 출력, 추가로 더하기 연산  국어점수+영수점수
+>>> kor = 90
+>>> eng = 85
+>>> total = 0
+>>> total = kor + eng
+>>> print("국어=", kor)
+>>> print("영어=", eng)
+>>> print("총점=", total)
+>>> print("총점=", (kor+eng))
+
+추가항목] 평균처리 
+>>> avg = total/2
+>>> avg = (kor+eng)/2
+>>> print("평균=", avg)
+     평균= 87.5 결과출력
+>>> avg = kor+eng/2  #틀린문법은 아니지만 결과가 이상하게 출력됨 
+>>> print("평균=", avg)
+     평균= 132.5
+
+kor = 37
+>>> print(type(kor))
+<class 'int'>
+
+>>> avg = 87.5
+>>> print(type(avg))
+ <class 'float'>
+
+>>> gender = False
+>>> print(type(gender))
+ <class 'bool'>   #맞다/틀리다 on/off True/False 불=부울
+
+>>> title = "board"
+>>> print(type(title))
+<class 'str'>  #string=연속적인 의미 
+
+>>> grade = 'B'
+>>> print(type(grade))
+<class 'str'>
+
+5교시 print(), input()이해
+title변수 = "겨울동장군"  고정된 데이터를 키보드에서 입력하고 싶어요
+화면출력 print(title) 
+
+>>> title = 'hehehehehehe'
+>>> title = '' #문자데이터 초기화 권장 
+>>> title = input('계절을 입력하세요 ? ')  
+>>> print( title , '시즌 입니다') 
+     
+>>> title = input('당신 성격 MBTI? ')  
+>>> print( title , '타입이시네요') 
+
+>>> title = input('좋아하는 디저트/과일/커피 입력하세요 ? ')  
+>>> print( title , '선호하는 디저트이군요') 
+
+>>> print(2+3)
+>>> print(7/4) 
+>>> print(7//4)  #정수
+>>> print(7/4) 
+>>> print(19//3) #정수
+>>> print(19/3)
+
+>>> print(7*4) 
+>>> print(7-4) 
+
+>>> print(5*2) 
+>>> print(9*2) 
+>>> print(5**2) 
+>>> print(9**2)
+>>> print(5**3) 
+>>> print(9**3)
+
+>>> print(5*2)
+>>> print('-' * 100) # *의미 반복 
+
+>>> print('★' * 1) 
+>>> print('★' * 2) 
+>>> print('★' * 3) 
+>>> print('★' * 4)
+>>> print('★' * 5) 
+
+실습4] 적절한 변수를 선택하셔서  사칙연산처리 출력 
+>>> x,y = 0,0
+>>> hap,sub,gob,mok,nmg = 0,0,0,0,0
+
+x,y데이터를 키보드에서 입력 해결 
+>>> x = input('첫번째숫자입력? ')
+첫번째숫자입력? 1200
+>>> y = input('두번째숫자입력? ')
+두번째숫자입력? 78
+>>> print(x+y) #input()에서 입력된 데이터는 문자로 인식
+120078  ===>>> 더하기연산은 아직해결못했습니다 
+
+
+번외 개인적으로 실습] 적절한 변수를 선택하셔서  사칙연산처리 출력 
+a=9  x=9  num1=9  data1=9  su1=9
+b=4  y=4  num2=4  data2=4  su2=4
+hap=0  #더하기
+sub=0  #빼기
+gob=0  #곱하기
+mok=0  #나누기 정수몫 2  
+nmg=0  #나머지  9%4=1
+
+hap = (x+y)
+sub = (x-y)
+gob = (x*y)
+mok = (x//y)
+nmgp = (x%y)
+
+5숫자가 있을때  3으로 나눗셈몫
+5/3 = 1 몫  나머지 2
+5%3 = 2 나머지 
+ 
+x = 9
+y = 4
+print(9-4)
+print(x-y)
+
+8교시 예습복습
+
+>>> exit()
+C:~~~~> exit 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+★-------------------------------------------------------------------
+파이썬 언어는 오픈소스 지원, 라이브러리 땡겨와서 여러분 작업어플에 설치해요
+설치할때 명령어 pip install 
+(가상이름)C:\~~~> pip install pandas
+(가상이름)C:\~~~> pip install numpy
+(가상이름)C:\~~~> pip install matplotlib
+(가상이름)C:\~~~> pip install openai
+
+(가상이름)C:\~~~> pip install pandas numpy matplotlib openai 
+(가상이름)C:\~~~> pip list 
+
+(가상이름)C:\~~~> pip freeze > requirements.txt 
+(가상이름)C:\~~~> pip freeze > install.txt
+
+(가상이름)C:\~~~> pip install -r requirements.txt
+
+
+파이썬에서 제어문 if~else
+파이썬에서 예외처리 9/0   9/b
+
+★-------------------------------------------------------------------
+#동아LABai 사이트 주소 mindlogic
+https://donga-ai.factchat.bot/auth
+
+#1번째 파이썬사이트 
+https://www.python.org/
+
+#2번째 파이썬코드를 기술하는 편집 vsCode
+https://code.visualstudio.com/download  
+
+## 파이썬 언어 문법의 주의사항
+1) 대소문자 구별 print()맞음  Print()틀림  
+2) 파이썬은 들여쓰기 잘해야 합니다 
+3) 파이썬 파일 확장자  test.py 
+4) 파이썬 주석처리 # 한줄주석
+5) 파이썬 문자,문자열   'F'  "coffee"  "F"  'coffee'
+6) 파이썬 시작코드는 출력  print('잔액' , 1200, '원')        
+
+윈도우 상태줄 검색입력란 cmd입력  cmd=command명령 터미날
+C:\Users\Donga>
+C:\Users\Donga> python --version
+ Python 3.12.10
+
+
+C:\Users\Donga> python
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>print(1200)
+ 1200
+>>>print('잔액', 1200)
+ 잔액 1200
+>>>print('잔액', 1200, '원')
+ 잔액 1200 원
+
+>>>print(1200)      #설명주석  숫자
+>>>print(1200+378)  #1578 더하기연산 사칙연산
+>>>print('1200'+'378') #문자로인식 1200378
+>>>print("1200"+"378") #문자로인식 1200378
+
+실습1] 여러분의  나이 출력하세요  27숫자 
+ 홍길동 나이는 27세 입니다 
+>>>print("홍길동 나이는", 27,"세 입니다")
+
+실습2] 
+>>> print('name : gil dong')
+>>> print('age : 27')
+
+실습3]변하는 값을 기억하는 공간이름=변수=variable
+kor = 90   
+eng = 85   
+total = 0
+total = kor + eng
+print(total)
+print('합계=', total)
+>>>exit()
+C:\Users\Donga>exit
+
+AI가 실제 생활이나 업무에서 어떤 일을 대신 도와줄 수 있는지 직접 경험해 보는 활동.
+### ** 평소 귀찮거나 반복되는 일 하나 골라보기**
+- 이메일 답장 쓰기
+- 회의록 정리
+- 블로그 글 초안 만들기
+- 음식 레시피 찾기
+- 오늘 일정 정리
+- 읽기 어려운 기사 요약
+
+
+
+
+#동아LABai 사이트 주소 mindlogic
+https://donga-ai.factchat.bot/auth
+
+#1번째 파이썬사이트 
+https://www.python.org/
+
+#2번째 파이썬코드를 기술하는 편집 vsCode
+https://code.visualstudio.com/download  
+
+#3번째 아나콘다 설치 (가상환경, 유용한 라이브러리)
+https://www.anaconda.com/download/success
+
+
+
+작업폴더
+C:\dongaAI폴더
+ㄴch01
+ㄴday1231 폴더는 지난주 금요일생성
+ㄴday0105stitch 폴더는 어제생성 
+ㄴday0106
+ㄴimages 줌채팅창에 다운로드 하셔서 압축풀기
+
+
+
+#1번째 파이썬사이트 
+https://www.python.org/
+
+#2번째 파이썬코드를 기술하는 편집 vsCode
+https://code.visualstudio.com/download  
+
+## 파이썬 언어 문법의 주의사항
+1) 대소문자 구별 print()맞음  Print()틀림  
+2) 파이썬은 들여쓰기 잘해야 합니다 
+3) 파이썬 파일 확장자  test.py 
+4) 파이썬 주석처리 # 한줄주석
+5) 파이썬 문자,문자열   'F'  "coffee"  "F"  'coffee'
+6) 파이썬 시작코드는 출력  print('잔액' , 1200, '원')        
+
+윈도우 상태줄 검색입력란 cmd입력  cmd=command명령 터미날
+C:\Users\Donga>
+C:\Users\Donga> python --version
+ Python 3.12.10
+
+
+C:\Users\Donga> python
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>print(1200)
+ 1200
+>>>print('잔액', 1200)
+ 잔액 1200
+>>>print('잔액', 1200, '원')
+ 잔액 1200 원
+
+>>>print(1200)      #설명주석  숫자
+>>>print(1200+378)  #1578 더하기연산 사칙연산
+>>>print('1200'+'378') #문자로인식 1200378
+>>>print("1200"+"378") #문자로인식 1200378
+
+실습1] 여러분의  나이 출력하세요  27숫자 
+ 홍길동 나이는 27세 입니다 
+>>>print("홍길동 나이는", 27,"세 입니다")
+
+실습2] 
+>>> print('name : gil dong')
+>>> print('age : 27')
+
+실습3]변하는 값을 기억하는 공간이름=변수=variable
+kor = 90   
+eng = 85   
+total = 0
+total = kor + eng
+print(total)
+print('합계=', total)
+>>>exit()
+C:\Users\Donga>exit
+
+AI가 실제 생활이나 업무에서 어떤 일을 대신 도와줄 수 있는지 직접 경험해 보는 활동.
+### ** 평소 귀찮거나 반복되는 일 하나 골라보기**
+- 이메일 답장 쓰기
+- 회의록 정리
+- 블로그 글 초안 만들기
+- 음식 레시피 찾기
+- 오늘 일정 정리
+- 읽기 어려운 기사 요약
+
+
+
+
+
+
+
+번외환경설정]
+시스템 환경 변수 편집
+환경변수 클릭  위쪽에 있는 path클릭 편집버튼클릭 
+오른쪽에서 새로만들기  
+C:\Users\Donga\AppData\Local\Programs\Python\Python312 복사붙여넣기 
+
+*-----------------------------------------------------------------
+#3번째 아나콘다 설치 (가상환경, 유용한 라이브러리)
+https://www.anaconda.com/download/success
+
+
+
+#5번째 생성형 AI로 자동 프리젠테이션 만들기(아래 실습1, 실습2 참고하세요)
+https://www.canva.com/ko_kr/
+https://gamma.app
+https://gamma.app
+주제입력을  "AI 리터러시의 개념과 세대별 인공지능 발전 흐름을 요약한 발표자료를 만들어줘" 
+
+#6번째 firebase 유료화정책
+https://studio.firebase.google.com/
+https://firebase.studio/
+테트리스 간단한 게임 만들어줘 
+instagram 가입화면 만들어줘
+
+#7번째 aistudio 유료화정책 
+https://aistudio.google.com/
+
+엄균호 님
+이종국 님
+서영    님
+
+
+
+#오후 1시간 ~ 2시간 파이썬
+1월8일 목요일에 똑같이 진행 
+
+#사이트 ai미디어제공(이미지,동영상,소리)
+https://labs.google/fx/ko/tools/image-fx
+https://gemini.google.com/
+https://runwayml.com/
+https://labs.google.com/mixboard
+https://stitch.withgoogle.com/
+
+
+
+
+작업폴더
+C:\dongaAI폴더
+ㄴch0
+ㄴday1231 폴더
+ㄴday0105stitch 폴더생성 ===>>> 여기서 2개문서만 새로작성
+   vsCode실행후  File => Opn Foder  ==>  day0105stitch
+
+
+#파이썬코드를 기술하는 편집 vsCode
+https://code.visualstudio.com/download  
+
+
+
+
+왼쪽 스튜디오 항목에서 챗봇만들기 
+ㄴ여러분의 관심사항 : 금융, 부동산, 게임, 음악, 뷰티, 교육, 문화재, 운동, 내부lms회의 
+  
+
+
+*------------------------------------------------------------------
+*------------------------------------------------------------------
+#1번째 파이썬사이트 
+https://www.python.org/
+
+#2번째 파이썬코드를 기술하는 편집 vsCode
+https://code.visualstudio.com/download  
+
+#3번째 아나콘다 설치 (가상환경, 유용한 라이브러리)
+https://www.anaconda.com/download/success
+
+작업폴더
+C:\dongaAI폴더
+ㄴch01
+ㄴday1231 작업폴더로 사용 
+
+#4번째 파이썬 규칙 
+ㄴ대소문자구별 print()맞음  
+ㄴ들여쓰기 적용 (제어if,반복문,함수에서 많이 사용)
+ㄴ화면출력 print(),  키보드입력input("나이입력")
+ㄴ문자열/문자  "F"   'F' 
+ㄴ코드주석 #code코드주석설명 
+
+
+
+★----------------------------------------------------------------------
+https://www.aihub.or.kr
+https://kosis.kr/index/index.do
+https://data.go.kr
+https://streamlit.io ===>>> 파이썬 + LLM서비스 
+https://www.ultralytics.com
+ 
+
+
+
+
+
